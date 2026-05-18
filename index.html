@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orion | Equipe de Engenharia Aeroespacial</title>
+    <meta name="description" content="Orion — Equipe universitária de engenharia aeroespacial. Desenvolvemos foguetes, participamos de competições e formamos os engenheiros do futuro.">
+    <meta name="keywords" content="Orion, engenharia aeroespacial, foguetes, LASC 2025, equipe universitária, competição de foguetes">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                    <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+                    <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M20 2 L20 38 M2 20 L38 20" stroke="currentColor" stroke-width="0.8" opacity="0.2"/>
+                    <circle cx="20" cy="20" r="2" fill="currentColor"/>
+                </svg>
+                <span>ORION</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#areas" class="nav-link">Áreas</a></li>
+                <li><a href="#conquistas" class="nav-link">Conquistas</a></li>
+                <li><a href="#processo" class="nav-link">Processo Seletivo</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#processo" class="btn btn-nav">Junte-se a nós</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO / HOME ===== -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero-rocket.png" alt="Lançamento de foguete" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                LASC 2025 — Competição Nacional
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">ORION</span>
+                <span class="title-line title-accent">Aerospace design</span>
+            </h1>
+            <p class="hero-subtitle">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+            </p>
+            <div class="hero-ctas">
+                <a href="#contato" class="btn btn-primary btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+                    Seja um Patrocinador
+                </a>
+                <a href="#processo" class="btn btn-outline btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+                    Participe da Equipe
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50 +</span>
+                    <span class="stat-label">Membros</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Áreas técnicas</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Competições</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Foguetes lançados</span>
+                </div>
+            </div>
+        </div>
+        <a href="#sobre" class="scroll-indicator" aria-label="Rolar para baixo">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="section sobre">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Quem somos</span>
+                <h2 class="section-title">Sobre a <span class="text-gradient">Orion</span></h2>
+                <p class="section-desc">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem.
+                </p>
+            </div>
+            <div class="sobre-grid">
+                <div class="sobre-content" data-animate>
+                    <div class="sobre-text">
+                        <h3>Nossa História</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                        </p>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                        </p>
+                        <h3>Trajetória e Conquistas</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                        </p>
+                    </div>
+                </div>
+                <div class="sobre-image" data-animate>
+                    <img src="assets/images/foguete.jpg" alt="Equipe Orion no workshop" loading="lazy">
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+            <div class="valores-grid" data-animate>
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h4>Missão</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.</p>
+                </div>
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h4>Visão</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.</p>
+                </div>
+                <div class="valor-card">
+                    <div class="valor-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h4>Valores</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NOSSAS ÁREAS ===== -->
+    <section id="areas" class="section areas">
+        <div class="areas-bg">
+            <img src="assets/images/space-bg.png" alt="" class="areas-bg-img" loading="lazy">
+            <div class="areas-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Especialidades</span>
+                <h2 class="section-title">Nossas <span class="text-gradient">Áreas</span></h2>
+                <p class="section-desc">
+                    Cada área é um pilar fundamental para o sucesso de nossas missões. 
+                    Conheça onde a inovação acontece.
+                </p>
+            </div>
+            <div class="areas-tabs" data-animate>
+                <button class="area-tab active" data-area="administrativo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    Administrativo
+                </button>
+                <button class="area-tab" data-area="aerodinamica">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Aerodinâmica
+                </button>
+                <button class="area-tab" data-area="computacao">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    Computação
+                </button>
+                <button class="area-tab" data-area="extensao">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                    Extensão
+                </button>
+                <button class="area-tab" data-area="pesquisa">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                    Pesquisa
+                </button>
+            </div>
+            <div class="areas-content" id="areasContent">
+                <!-- Administrativo -->
+                <div class="area-panel active" id="area-administrativo" data-animate>
+                    <div class="area-panel-grid">
+                        <div class="area-info">
+                            <div class="area-number">01</div>
+                            <h3>Administrativo</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                            </p>
+                            <h4>Atividades</h4>
+                            <ul class="area-activities">
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            </ul>
+                        </div>
+                        <div class="area-visual">
+                            <div class="area-card-visual">
+                                <div class="area-icon-large">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                                    </svg>
+                                </div>
+                                <div class="area-metrics">
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">12</span>
+                                        <span class="metric-label">Membros</span>-->
+                                    </div>
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">8</span>
+                                        <span class="metric-label">Parceiros</span>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Aerodinâmica -->
+                <div class="area-panel" id="area-aerodinamica">
+                    <div class="area-panel-grid">
+                        <div class="area-info">
+                            <div class="area-number">02</div>
+                            <h3>Aerodinâmica</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                            </p>
+                            <h4>Atividades</h4>
+                            <ul class="area-activities">
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            </ul>
+                        </div>
+                        <div class="area-visual">
+                            <div class="area-card-visual">
+                                <div class="area-icon-large">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                        <path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                    </svg>
+                                </div>
+                                <div class="area-metrics">
+                                    <div class="area-metric">
+                                       <!-- <span class="metric-value">10</span>
+                                        <span class="metric-label">Membros</span>-->
+                                    </div>
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">∞</span>
+                                        <span class="metric-label">Simulações</span>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Computação -->
+                <div class="area-panel" id="area-computacao">
+                    <div class="area-panel-grid">
+                        <div class="area-info">
+                            <div class="area-number">03</div>
+                            <h3>Computação</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                            </p>
+                            <h4>Atividades</h4>
+                            <ul class="area-activities">
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            </ul>
+                        </div>
+                        <div class="area-visual">
+                            <div class="area-card-visual">
+                                <div class="area-icon-large">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                        <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                                    </svg>
+                                </div>
+                                <div class="area-metrics">
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">10</span>
+                                        <span class="metric-label">Membros</span>-->
+                                    </div>
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">5k+</span>
+                                        <span class="metric-label">Linhas de código</span>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Extensão -->
+                <div class="area-panel" id="area-extensao">
+                    <div class="area-panel-grid">
+                        <div class="area-info">
+                            <div class="area-number">04</div>
+                            <h3>Extensão</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                            </p>
+                            <h4>Atividades</h4>
+                            <ul class="area-activities">
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            </ul>
+                        </div>
+                        <div class="area-visual">
+                            <div class="area-card-visual">
+                                <div class="area-icon-large">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+                                    </svg>
+                                </div>
+                                <div class="area-metrics">
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">8</span>
+                                        <span class="metric-label">Membros</span>-->
+                                    </div>
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">500+</span>
+                                        <span class="metric-label">Vidas impactadas</span>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pesquisa -->
+                <div class="area-panel" id="area-pesquisa">
+                    <div class="area-panel-grid">
+                        <div class="area-info">
+                            <div class="area-number">05</div>
+                            <h3>Pesquisa</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sit amet fermentum lorem. Ut eu neque a lectus interdum auctor. Nunc non tincidunt felis.
+                            </p>
+                            <h4>Atividades</h4>
+                            <ul class="area-activities">
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            </ul>
+                        </div>
+                        <div class="area-visual">
+                            <div class="area-card-visual">
+                                <div class="area-icon-large">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                        <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+                                    </svg>
+                                </div>
+                                <div class="area-metrics">
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">10</span>
+                                        <span class="metric-label">Membros</span>-->
+                                    </div>
+                                    <div class="area-metric">
+                                        <!--<span class="metric-value">3</span>
+                                        <span class="metric-label">Artigos publicados</span>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONQUISTAS (TIMELINE) ===== -->
+    <section id="conquistas" class="section conquistas">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Trajetória</span>
+                <h2 class="section-title">Nossas <span class="text-gradient">Conquistas</span></h2>
+                <p class="section-desc">
+                    Uma linha do tempo de superação, aprendizado e voos cada vez mais altos.
+                </p>
+            </div>
+            <div class="timeline" data-animate>
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span class="timeline-year">2021</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <span class="timeline-badge">Fundação</span>
+                        </div>
+                        <!--<h3>Nasce a Orion</h3>
+                        <p>Um grupo de 12 estudantes de engenharia se une com o sonho de construir foguetes. Nasce oficialmente a equipe Orion.</p>-->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span class="timeline-year">2022</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <span class="timeline-badge">Marco técnico</span>
+                        </div>
+                        <!--<h3>Primeiro teste estático</h3>
+                        <p>Realizamos com sucesso o primeiro teste estático de motor. A equipe cresce para 30 membros e se estrutura em áreas técnicas.</p>-->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span class="timeline-year">2023</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <span class="timeline-badge badge-gold">Competição</span>
+                        </div>
+                        <!--<h3>Primeira participação na LASC</h3>
+                        <p>Estreia na Latin American Space Challenge com nosso primeiro foguete, o <strong>Orion I</strong>. Alcançamos apogeu de 1.200 metros.</p>-->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span class="timeline-year">2024</span>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-card-header">
+                            <span class="timeline-badge badge-gold">Evolução</span>
+                        </div>
+                        <!--<h3>Orion II — Novo recorde</h3>
+                        <p>Lançamento do <strong>Orion II</strong> com sistema de telemetria desenvolvido internamente. Novo recorde de apogeu: 2.500 metros. Top 10 na LASC 2024.</p>-->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot active">
+                        <span class="timeline-year">2025</span>
+                    </div>
+                    <div class="timeline-card timeline-card-highlight">
+                        <div class="timeline-card-header">
+                            <span class="timeline-badge badge-accent">Atual</span>
+                        </div>
+                        <!--<h3>Rumo à LASC 2025</h3>
+                        <p>Desenvolvimento do <strong>Orion III</strong> — nosso foguete mais ambicioso, com sistema de recuperação dupla e aviônica avançada. Meta: pódio na LASC 2025.</p>-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESSO SELETIVO ===== -->
+    <section id="processo" class="section processo">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Faça parte</span>
+                <h2 class="section-title">Processo <span class="text-gradient">Seletivo</span></h2>
+                <p class="section-desc">
+                    Quer fazer parte de uma equipe que transforma sonhos em engenharia real? 
+                    Seu lugar é aqui.
+                </p>
+            </div>
+            <div class="processo-grid" data-animate>
+                <div class="processo-info">
+                    <div class="processo-steps">
+                        <div class="processo-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Inscrição Online</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            </div>
+                        </div>
+                        <div class="processo-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Dinâmica em Grupo</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            </div>
+                        </div>
+                        <div class="processo-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Entrevista Individual</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            </div>
+                        </div>
+                        <div class="processo-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Período de Capacitação</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="processo-sidebar">
+                    <div class="processo-card">
+                        <div class="processo-card-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <h4>Datas Importantes</h4>
+                        <ul class="processo-dates">
+                            <li>
+                                <span class="date-label">Inscrições</span>
+                                <span class="date-value">(data)</span>
+                            </li>
+                            <li>
+                                <span class="date-label">Dinâmica</span>
+                                <span class="date-value">(data)</span>
+                            </li>
+                            <li>
+                                <span class="date-label">Entrevistas</span>
+                                <span class="date-value">(data)</span>
+                            </li>
+                            <li>
+                                <span class="date-label">Resultado</span>
+                                <span class="date-value">(data)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="processo-card">
+                        <h4>Pré-requisitos</h4>
+                        <ul class="processo-requisitos">
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        </ul>
+                    </div>
+                    <a href="#contato" class="btn btn-primary btn-block">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        Inscreva-se Agora
+                    </a>
+                    <div class="processo-downloads">
+                        <a href="#" class="download-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Edital do Processo Seletivo (PDF)
+                        </a>
+                        <!--<a href="#" class="download-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Proposta de Patrocínio (PDF)-->
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="section contato">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Fale conosco</span>
+                <h2 class="section-title">Entre em <span class="text-gradient">Contato</span></h2>
+                <p class="section-desc">
+                    Tem interesse em nos patrocinar, participar da equipe ou simplesmente quer saber mais? 
+                    Adoraríamos ouvir você.
+                </p>
+            </div>
+            <div class="contato-grid" data-animate>
+                <form class="contato-form" id="contatoForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="" disabled selected>Selecione um assunto</option>
+                            <option value="patrocinio">Quero ser patrocinador</option>
+                            <option value="processo">Quero participar da equipe</option>
+                            <option value="parceria">Proposta de parceria</option>
+                            <option value="imprensa">Imprensa / Mídia</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                        <span class="btn-text">Enviar Mensagem</span>
+                        <span class="btn-loading" style="display:none;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="spin"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="30 70"/></svg>
+                            Enviando...
+                        </span>
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                    <div class="form-success" id="formSuccess" style="display:none;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <p>Mensagem enviada com sucesso! Entraremos em contato em breve.</p>
+                    </div>
+                </form>
+                <div class="contato-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>E-mail Geral</h4>
+                            <a href="mailto:contato@equipeorion.com.br">email de contato</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Patrocínio</h4>
+                            <a href="mailto:patrocinio@equipeorion.com.br">email de patrocínio</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Processo Seletivo</h4>
+                            <a href="mailto:recrutamento@equipeorion.com.br">email para o processo seletivo</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Redes Sociais</h4>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/orion.aerospace/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </a>
+                            <a href="https://www.linkedin.com/company/orion-aerospace-design/posts/?feedView=all" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+                            <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+                            <circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="20" cy="20" r="2" fill="currentColor"/>
+                        </svg>
+                        <span>ORION</span>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#areas">Áreas</a></li>
+                        <li><a href="#conquistas">Conquistas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Participe</h4>
+                    <ul>
+                        <li><a href="#processo">Processo Seletivo</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#">Patrocínio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Equipe Orion. Todos os direitos reservados.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
